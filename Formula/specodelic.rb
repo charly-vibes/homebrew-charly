@@ -4,30 +4,30 @@
 class Specodelic < Formula
   desc "Markdown specification format (Intent / Constraints / Model / Properties) and the spk CLI"
   homepage "https://github.com/charly-vibes/specodelic"
-  version "0.14.0"
+  version "0.15.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/charly-vibes/specodelic/releases/download/v0.14.0/specodelic_0.14.0_darwin_arm64.tar.gz"
-      sha256 "efc67249ed54687d446f80a8e25a3355f0db04b9f19a415f93631191d605eb7a"
+      url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_darwin_arm64.tar.gz"
+      sha256 "20c3810ae823eaf45f5554d03518d6a7fb098791f6d68bcaa573f9966ac3b9c0"
     end
     on_intel do
-      url "https://github.com/charly-vibes/specodelic/releases/download/v0.14.0/specodelic_0.14.0_darwin_amd64.tar.gz"
-      sha256 "57d716336f82e37d7015ec50bdf571babeaca5d57759adf45fa7995b7032e10b"
+      url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_darwin_amd64.tar.gz"
+      sha256 "b58661f5f468c2e2075df698b6b42b78f1ee651a82c132fdf4050c66570577d9"
     end
   end
 
   on_linux do
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/charly-vibes/specodelic/releases/download/v0.14.0/specodelic_0.14.0_linux_arm64.tar.gz"
-        sha256 "5c1d87397ed429b3756f0c7a48dce96674d9b310a6d508ed86be31b262c8bafa"
+        url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_linux_arm64.tar.gz"
+        sha256 "28385e29818c7e7dffda4cbd7fd280c9c56a21ed72b1dba5a9cdf06d6e1c951b"
       end
     end
     on_intel do
-      url "https://github.com/charly-vibes/specodelic/releases/download/v0.14.0/specodelic_0.14.0_linux_amd64.tar.gz"
-      sha256 "3a66103bacc705048ce78091f05c47faf6038e8a1b7960f3039df288853ab265"
+      url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_linux_amd64.tar.gz"
+      sha256 "1adb63e778b16d492c9fedea57d9492c7040121814e7f55e72eca872284a6c12"
     end
   end
 
