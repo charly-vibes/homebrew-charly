@@ -4,30 +4,30 @@
 class Testaruda < Formula
   desc "Language-agnostic test selection engine"
   homepage "https://github.com/charly-vibes/testaruda"
-  version "0.5.10"
+  version "0.5.11"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.10/testaruda_0.5.10_darwin_arm64.tar.gz"
-      sha256 "20a5abd4310858f8bf0b80d566f6239c16b1523f0dcf8d7a0751934c27979524"
+      url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.11/testaruda_0.5.11_darwin_arm64.tar.gz"
+      sha256 "c58581d64722ea569dd10863f2be219c964182410be8ea214f3aefb8890af0e4"
     end
     on_intel do
-      url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.10/testaruda_0.5.10_darwin_amd64.tar.gz"
-      sha256 "7db5a12bef6a97ffc677b2db2cc3921021078105bdd4375b50b4a8bca8ba76fd"
+      url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.11/testaruda_0.5.11_darwin_amd64.tar.gz"
+      sha256 "b10399b7972e70fa358be4b5d6b8899b7a8380f36e7768bcef2d11295bf55702"
     end
   end
 
   on_linux do
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.10/testaruda_0.5.10_linux_arm64.tar.gz"
-        sha256 "87ecd67dc37c0670fd217b08221efd8ea3d54ad9fd4808f5117c2a5adadfcfe7"
+        url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.11/testaruda_0.5.11_linux_arm64.tar.gz"
+        sha256 "2a6d11cf8d9ee6b521dced30c1893af61443fc6e2a19d8c84cff421da1d9c296"
       end
     end
     on_intel do
-      url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.10/testaruda_0.5.10_linux_amd64.tar.gz"
-      sha256 "050be47a3f393a035ae07a4d1eb5d665a4c5f1b5492c677122ead1f664989a5c"
+      url "https://github.com/charly-vibes/testaruda/releases/download/v0.5.11/testaruda_0.5.11_linux_amd64.tar.gz"
+      sha256 "fe8e001823702e96f8d001555b084ad6910a88dfc0fe22a84c2ea58c03334d91"
     end
   end
 
