@@ -4,30 +4,30 @@
 class Specodelic < Formula
   desc "Markdown specification format (Intent / Constraints / Model / Properties) and the spk CLI"
   homepage "https://github.com/charly-vibes/specodelic"
-  version "0.15.0"
+  version "0.16.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_darwin_arm64.tar.gz"
-      sha256 "20c3810ae823eaf45f5554d03518d6a7fb098791f6d68bcaa573f9966ac3b9c0"
+      url "https://github.com/charly-vibes/specodelic/releases/download/v0.16.0/specodelic_0.16.0_darwin_arm64.tar.gz"
+      sha256 "3274c029ab03df4e92623a1690a35f40628cdd9cb0046fcf779fdd95fca90888"
     end
     on_intel do
-      url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_darwin_amd64.tar.gz"
-      sha256 "b58661f5f468c2e2075df698b6b42b78f1ee651a82c132fdf4050c66570577d9"
+      url "https://github.com/charly-vibes/specodelic/releases/download/v0.16.0/specodelic_0.16.0_darwin_amd64.tar.gz"
+      sha256 "cd65b506e415298bc2cfafbae4ea1ffa24eb5f126f70a719e8b779e6389b5359"
     end
   end
 
   on_linux do
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_linux_arm64.tar.gz"
-        sha256 "28385e29818c7e7dffda4cbd7fd280c9c56a21ed72b1dba5a9cdf06d6e1c951b"
+        url "https://github.com/charly-vibes/specodelic/releases/download/v0.16.0/specodelic_0.16.0_linux_arm64.tar.gz"
+        sha256 "c994065837d6d6b0c3eb1fb7570d8d0ad9d67f020dd2c54a6af7b5b419664e69"
       end
     end
     on_intel do
-      url "https://github.com/charly-vibes/specodelic/releases/download/v0.15.0/specodelic_0.15.0_linux_amd64.tar.gz"
-      sha256 "1adb63e778b16d492c9fedea57d9492c7040121814e7f55e72eca872284a6c12"
+      url "https://github.com/charly-vibes/specodelic/releases/download/v0.16.0/specodelic_0.16.0_linux_amd64.tar.gz"
+      sha256 "690438b7704c42f83607afa95f155f0e69943649e26086f9181b0b918e19dca9"
     end
   end
 
