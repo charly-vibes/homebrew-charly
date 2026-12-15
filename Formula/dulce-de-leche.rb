@@ -4,30 +4,30 @@
 class DulceDeLeche < Formula
   desc "Orchestrator for the charly-vibes tool ecosystem"
   homepage "https://github.com/charly-vibes/dulce-de-leche"
-  version "0.14.2"
+  version "0.14.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.2/ddl_0.14.2_darwin_arm64.tar.gz"
-      sha256 "88666bdbe9b2ef75b7523d530de60f9393ac6d48a9f655f76dc0d28ba0d49aa8"
+      url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.3/ddl_0.14.3_darwin_arm64.tar.gz"
+      sha256 "0b07955f4be62674c81e120fd112dde2ded1c938a5f6052ffec7d48e1f83e8eb"
     end
     on_intel do
-      url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.2/ddl_0.14.2_darwin_amd64.tar.gz"
-      sha256 "bdd1a9de34c9e1dc0059f24577e62cec13d92bd20ba3f1987b6d671f8546bf6e"
+      url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.3/ddl_0.14.3_darwin_amd64.tar.gz"
+      sha256 "50c862fcf014baa0626327f6f61a05f496b963c43867161cd20ef568ad1335ca"
     end
   end
 
   on_linux do
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.2/ddl_0.14.2_linux_arm64.tar.gz"
-        sha256 "101ab94f16e5b3b3a8ddf11b291b77ef449a7d02086279e882964d26611c0de5"
+        url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.3/ddl_0.14.3_linux_arm64.tar.gz"
+        sha256 "84c53f28034eb070702ed40eb6706a1958a21080856d195d286c84fd1c89dc91"
       end
     end
     on_intel do
-      url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.2/ddl_0.14.2_linux_amd64.tar.gz"
-      sha256 "777fc01a04e6dee33df5967e912a1d2630feed5535ec7dc4dc31c643dceb5706"
+      url "https://github.com/charly-vibes/dulce-de-leche/releases/download/v0.14.3/ddl_0.14.3_linux_amd64.tar.gz"
+      sha256 "8d1f6a45db4472886c63dda167e1b503c136c958c12969f3a81dff315d033926"
     end
   end
 
